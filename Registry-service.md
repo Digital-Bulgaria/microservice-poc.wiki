@@ -1,8 +1,8 @@
 # Description
 
-The registry contains an embedded Eureka server. All microservices register in Eureka and this is the place where all service lookups are addressed. Load balancing is an important part of this process.
+The registry service contains an embedded Eureka server. All microservices register in Eureka and this is the place where all service lookups are routed. Load balancing is an important part of this process. The service is not available behind the Zuul proxy.
 
-# Startring the service 
+# Startring the service standalone
 
 Change to the main project directory and execute:
 
