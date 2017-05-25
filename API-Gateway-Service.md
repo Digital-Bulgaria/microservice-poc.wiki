@@ -2,7 +2,7 @@
 
 The API gateway service is currently used as a proxy and a load balancer to the remaining microservices. It uses the Zuul gateway part of the [Netflix Spring Cloud](http://cloud.spring.io/spring-cloud-netflix/spring-cloud-netflix.html). The service is meant to be the single entry point to the system used by various client applications. It exposes the REST API and routes to the correct service based on the data in the Eureka registry and the Zuul configuration.
 
-# Startring the service
+# Startring the service standalone
 
 Change to the main project directory and execute: 
 
