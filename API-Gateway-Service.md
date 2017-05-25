@@ -4,4 +4,4 @@ The API gateway service is currently used as a proxy and a load balancer to the 
 
 # Startring the service
 
-Change to the main project directory and execute `gradlew bootRun`. The gateway should be started and available at [http://localhost:8080](http://localhost:8080).
+Change to the main project directory and execute `gradlew :api-gateway-service:bootRun`. The gateway should be started and available at [http://localhost:8080](http://localhost:8080).
