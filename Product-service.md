@@ -2,13 +2,7 @@
 
 The product service currently exposes a REST API for managing products. Basically these are simple CRUD operations. The interesting point is that some of the operations need authentication and authorization thus the product service is configured as a resource server in the same time. It communicates with the `uaa-service` to grant permissions for the protected operations. It detects the location of the `uaa-service` from the Eureka registry and also provides appropriate load balancing with the Ribbon client.
 
-# Startring the service
-
-Make sure that the Eureka and the configuration services are up. Change to the main project directory and execute: 
-
-`gradlew :product-service:bootRun`. 
-
-The product service should be started and available at [http://localhost:5000](http://localhost:5000). It should be accessed via the Zuul gateway normally. Protected endpoints are authenticated with OAuth 2.0. Example:
+The running product service is available at [http://localhost:5000](http://localhost:5000). It should be accessed via the Zuul gateway normally. Protected endpoints are authenticated with OAuth 2.0. Example:
 
 ```
 curl -X POST \
