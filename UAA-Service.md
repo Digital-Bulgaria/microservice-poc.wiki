@@ -1,10 +1,6 @@
 # Description
 
-The user accounting and authorizing service issues OAuth 2.0 access tokens and manages user information. It also provides OAuth 2.0 token check endpoints. Other services might be resource servers and use this service to authorize requests. Tokens are issued with the OAuth password grant flow.
-
-# Starting the service
-
-Change to the main project directory and execute `gradlew :uaa-service:bootRun`. The gateway service be started and available at [http://localhost:5060](http://localhost:5060). It should be accessed via the Zuul gateway. Here is a sample request for token routed through the gateway:
+The user accounting and authorizing service issues OAuth 2.0 access tokens and manages user information. It also provides OAuth 2.0 token check endpoints. Other services might be resource servers and use this service to authorize requests. Tokens are issued with the OAuth password grant flow. The gateway service is available at [http://localhost:5060](http://localhost:5060). It should be accessed via the Zuul gateway from end clients but also from internal services. Here is a sample request for token routed through the gateway:
 
 ```
 curl -X POST \
