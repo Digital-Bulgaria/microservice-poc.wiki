@@ -4,7 +4,7 @@ The product service currently exposes a REST API for managing products. Basicall
 
 # Startring the service
 
-Change to the main project directory and execute: 
+Make sure that the Eureka and the configuration services are up. Change to the main project directory and execute: 
 
 `gradlew :product-service:bootRun`. 
 
