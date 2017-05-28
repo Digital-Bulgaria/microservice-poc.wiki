@@ -5,3 +5,5 @@
     * [[UAA Service|UAA-Service]]
     * [[Configuration Service|Configuration-Service]]
     * [[Monitoring Service|Monitoring-Service]]
+  * Infrastructure
+    * [[Important Endpoints|Important-Endpoints]]
