@@ -1,4 +1,4 @@
-The endpoints are normally registered into the Eureka server. Anyways the table above gives information about the default location of important and interesting endpoints:
+The endpoints are normally registered into the Eureka server. Anyways the table below gives information about the default location of important and interesting endpoints (the host may differ depending on how do you start the application):
 
 | Endpoint  | Description  |
 |---|---|
@@ -9,4 +9,4 @@ The endpoints are normally registered into the Eureka server. Anyways the table 
 | [http://localhost:5000](http://localhost:5000) | The product service. Exposes REST API for product manipulation. |
 | [http://localhost:5060](http://localhost:5060) | The UAA service - user auth and accounting services. Issues OAuth2.0 tokens and user information.  |
 
-This information is normally needed during development time only.
+This information is normally needed during development time.
