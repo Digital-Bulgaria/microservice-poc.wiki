@@ -14,11 +14,15 @@ First start the registry service, then the configuration service and finally som
 
 # Docker
 
-All services may be started with docker compose. Navigate to the project root and execute:
+All services may be started with docker compose. 
+
+The Travis CI uploads an image of each service [here](https://hub.docker.com/r/luchob/) after each successful build.
+
+Navigate to the project root and execute:
 
 `docker-compose up`
 
-To check if the latest images are stale locally, execute:
+The startup may take some time, especially if the related docker images are not available locally. To check if the latest images are up-to-date locally, execute:
 
 `docker-compose pull`
 
