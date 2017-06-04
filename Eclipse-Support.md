@@ -1,4 +1,4 @@
-The project is implemented in Eclipse/STS and there is explicit support for this IDE. Although plain Eclipse can be used it is recommended to use STS which is a customized Eclipse appropriate for Spring development. To import the project in this environment follow these simple steps:
+The project is implemented in Eclipse/STS and there is explicit support for this IDE. Although plain Eclipse can be used it is recommended to use STS which is a customized Eclipse convenient for Spring development. To import the project in this environment follow these simple steps:
 
 Clone the project:
 
