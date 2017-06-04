@@ -6,5 +6,6 @@
     * [[Configuration Service|Configuration-Service]]
     * [[Monitoring Service|Monitoring-Service]]
   * Infrastructure
+    * [[Running the application|Running-The-Application]]
     * [[Important Endpoints|Important-Endpoints]]
     * [[Eclipse Support|Eclipse-Support]]
