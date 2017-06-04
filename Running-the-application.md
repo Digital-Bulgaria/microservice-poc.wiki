@@ -8,6 +8,10 @@ The easiest way is to create a local mapping (e.g. under Windows - by adding an 
 
 `-Deureka.client.serviceUrl.defaultZone=<registry-endpoint-here>`
 
+# Start up order
+
+First start the registry service, then the configuration service and finally some of the remaining services in any order.
+
 # Docker
 
 All services may be started with docker compose. Navigate to the project root and execute:
@@ -22,13 +26,24 @@ After some minutes the services should be up and running and available on the ex
 
 `docker-machine ip`
 
-Depending on the network class and some other environment values this may output `192.168.99.100`, for example. This is the IP where the application will be normally available.
+Depending on the network class and some other environment values this may output `192.168.99.100`, for example. This is the IP where the application will be normally available, e.g:
+
+![image](https://cloud.githubusercontent.com/assets/10339738/26760629/b744adf8-4926-11e7-8226-a74e6ce32c3d.png)
 
 
-Running with Eclipse/STS
 
-TODO
+# Running with Eclipse/STS
 
-Running with gradle
+When the project is imported in Eclipse/STS each service may be run as a normal java application (right click on the main class and run as java application). It is highly recommended to limit the memory consumed by each service because starting all of them with unreasonably high maximums may cause significant loads):
 
-TODO:
+![image](https://cloud.githubusercontent.com/assets/10339738/26760580/88c97cd4-4925-11e7-82d3-5adf91495449.png)
+
+If STS is used the spring dashboard is a really nice tool for starting stopping and restarting of the services.
+
+![image](https://cloud.githubusercontent.com/assets/10339738/26760602/2ba75642-4926-11e7-8b90-0a3294bc25fe.png)
+ 
+# Running with gradle
+
+This is the least recommended way to start the services. It consumes way too much resources (engaging gradle deamons) and passing configurations is tricky. In the project root execute:
+
+`gradlew :<service-name>:bootRun`
