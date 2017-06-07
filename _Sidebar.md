@@ -5,6 +5,7 @@
     * [[UAA Service|UAA-Service]]
     * [[Configuration Service|Configuration-Service]]
     * [[Monitoring Service|Monitoring-Service]]
+    * [[Kafka|Kafka]]
   * Infrastructure
     * [[Running the application|Running-The-Application]]
     * [[Important Endpoints|Important-Endpoints]]
