@@ -1,16 +1,16 @@
 # General notes
 
-How do I run all that? That is a good question and the answer depends on why would you like to run it. Currently the PoC is under construction but two ways are considered - using docker compose or running one or more services locally in a development environment. 
+How do I run all that? That is a good question and the answer depends on why would you like to run it. We are still not completely sure either :) Currently the PoC is under construction but two ways are considered - using docker compose or running one or more services locally in a development environment. Some of the services need Kafka to operated properly too.
 
-All services (except the registry service) need to resolve the host `registry-service`. When using docker compose this host should be available in the network where the containers are running. In local development environment though this is not the case. Usually the registry service runs on `localhost`.
+All services (except the registry service) need to resolve the host `registry-service`. When using docker compose this host should be available in the network where the containers are running. In local development environment though this is not the case. Usually the registry service runs on `localhost`. Some services need to resolve the host `kafka`. If you run kafka from the provided docker images (see the /kafka directory) then this host should resolve to your docker IP.
 
-The easiest way is to create a local mapping (e.g. under Windows - by adding an entry in the `hosts` file). Another way to handle this issue is by passing the following option to the run configuration of any service (except the registry service): 
+The easiest way is to create a local mapping (e.g. under Windows\Linux - by adding an entry in the `hosts` file). Another way to handle this issue is by passing the following option (valid for the registry service only) to the run configuration of any service (except the registry service, of course): 
 
 `-Deureka.client.serviceUrl.defaultZone=<registry-endpoint-here>`
 
 # Start up order
 
-First start the registry service, then the configuration service and finally some of the remaining services in any order.
+First start the registry service, then the configuration service and finally some of the remaining services in any order. Kafka should be started too, but the order does not matter.
 
 # Docker
 
